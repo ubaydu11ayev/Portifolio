@@ -1,0 +1,118 @@
+:root {
+  /* ── Dark Neomorphism Base (neutral charcoal) ── */
+  --bg:        #1c1c1e;
+  --surface:   #242426;
+  --surface-2: #2c2c2e;
+  --surface-3: #343436;
+  --border:       rgba(255, 255, 255, 0.06);
+  --border-hover: rgba(201, 162, 75,  0.40);
+
+  /* Gold Accents */
+  --gold:            #C9A24B;
+  --gold-soft:       #E3C77A;
+  --gold-deep:       #8F7230;
+  --gold-glow:       rgba(201, 162, 75, 0.14);
+  --gold-glow-strong: rgba(201, 162, 75, 0.32);
+
+  /* Text */
+  --text:         #EDEDED;
+  --text-muted:   #A0A0A0;
+  --text-dim:     #606060;
+  --text-inverse: #1c1c1e;
+
+  /* Fonts */
+  --font-serif: 'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif;
+  --font-sans:  'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono:  'JetBrains Mono', monospace;
+
+  /* Layout */
+  --max-width:    1100px;
+  --header-height: 70px;
+  --radius-sm:   10px;
+  --radius-md:   18px;
+  --radius-lg:   26px;
+  --radius-full: 9999px;
+
+  /* Motion */
+  --ease-smooth:    cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast:   0.25s;
+  --duration-normal: 0.45s;
+  --duration-slow:   0.80s;
+
+  /* ── Neomorphic Shadows (dark) ──
+     Key: dark shadow below-right + subtle bright shadow top-left */
+  --neo-shadow:
+    8px  8px 18px rgba(0, 0, 0, 0.55),
+   -5px -5px 12px rgba(255, 255, 255, 0.045);
+
+  --neo-shadow-inset:
+    inset  5px  5px 12px rgba(0, 0, 0, 0.55),
+    inset -4px -4px  9px rgba(255, 255, 255, 0.04);
+
+  --neo-shadow-hover:
+    10px 10px 24px rgba(0, 0, 0, 0.65),
+    -6px  -6px 14px rgba(255, 255, 255, 0.05),
+    0    0    22px rgba(201, 162, 75, 0.18);
+
+  --neo-shadow-gold:
+    8px  8px 18px rgba(0, 0, 0, 0.55),
+   -5px -5px 12px rgba(255, 255, 255, 0.045),
+    0    0   28px rgba(201, 162, 75, 0.22);
+
+  /* Legacy compat */
+  --shadow-gold: 0 0 30px rgba(201, 162, 75, 0.20);
+  --shadow-card: var(--neo-shadow);
+
+  /* Z-Index */
+  --z-background: -1;
+  --z-normal:    1;
+  --z-sticky:  100;
+  --z-dropdown: 200;
+  --z-cursor:  900;
+  --z-overlay: 1000;
+  --z-modal:   1100;
+  --z-toast:   1200;
+}
+
+/* ── Light Neomorphism ── */
+[data-theme="light"] {
+  --bg:        #E4E4E8;
+  --surface:   #EBEBEF;
+  --surface-2: #DDDDE3;
+  --surface-3: #D2D2DA;
+  --border:       rgba(0, 0, 0, 0.07);
+  --border-hover: rgba(154, 122, 46, 0.40);
+
+  --gold:            #9A7A2E;
+  --gold-soft:       #B89645;
+  --gold-deep:       #6B521D;
+  --gold-glow:       rgba(154, 122, 46, 0.12);
+  --gold-glow-strong: rgba(154, 122, 46, 0.26);
+
+  --text:         #1A1A1A;
+  --text-muted:   #555555;
+  --text-dim:     #909090;
+  --text-inverse: #EBEBEF;
+
+  /* Neomorphic Shadows (light — bright highlight + dark dip) */
+  --neo-shadow:
+    8px  8px 18px rgba(0, 0, 0, 0.14),
+   -5px -5px 12px rgba(255, 255, 255, 0.85);
+
+  --neo-shadow-inset:
+    inset  5px  5px 12px rgba(0, 0, 0, 0.13),
+    inset -4px -4px  9px rgba(255, 255, 255, 0.85);
+
+  --neo-shadow-hover:
+    10px 10px 24px rgba(0, 0, 0, 0.17),
+    -6px  -6px 14px rgba(255, 255, 255, 0.90),
+    0    0    22px rgba(154, 122, 46, 0.14);
+
+  --neo-shadow-gold:
+    8px  8px 18px rgba(0, 0, 0, 0.14),
+   -5px -5px 12px rgba(255, 255, 255, 0.85),
+    0    0   28px rgba(154, 122, 46, 0.20);
+
+  --shadow-gold: 0 0 25px rgba(154, 122, 46, 0.14);
+  --shadow-card: var(--neo-shadow);
+}
